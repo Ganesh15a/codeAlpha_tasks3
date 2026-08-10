@@ -4,7 +4,7 @@ A modern and responsive personal portfolio website designed to showcase my skill
 
 ## 🌐 Live Demo
 
-(Add your deployed website link here)
+https://ganesh15a.github.io/codeAlpha_tasks3/
 
 ---
 
@@ -108,6 +108,13 @@ A professional developer portfolio website created to showcase my skills, projec
 **Technologies:**
 
 React.js, HTML, CSS, JavaScript
+
+## screenshot
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/a974cda0-2761-4b3e-b779-03afe4de5c27" />
+
+<img width="1915" height="977" alt="image" src="https://github.com/user-attachments/assets/b7c914d8-66de-47b5-a951-908d0ef6b390" />
+
+<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/3719c8e8-ebd1-401c-866f-5dad1dd4f461" />
 
 
 
